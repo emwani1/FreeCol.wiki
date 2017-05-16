@@ -23,6 +23,7 @@ The objective of this project is to go through each package and determine which 
 - Generate unit tests for important classes and make sure those unit tests are effective through mutation testing. In this case, we have chosen to test classes from the common.model package, since the classes in that package drive the game.
 - Identify any memory leaks or classes that use unnecessary amounts of memory.
 - Assess the effectiveness of existing unit tests.
+- Perform static analysis to find faults in the code.
 
 ### 1.3 - Scope
 **Testing will be performed at several points in the life cycle as the product is constructed. Testing is a very 'dependent' activity. As a result, test planning is a continuing activity performed throughout the system development life cycle. Test plans must be developed for each level of product testing.**
