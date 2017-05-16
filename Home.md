@@ -99,6 +99,7 @@ The parts that we will be testing on are mainly the classes that are located on 
 - PIT Mutation
 - Google CodePro
 - Eclipse memory analyzer
+- FindBugs
 
 ### 8.4 - Risks and Assumptions
 
