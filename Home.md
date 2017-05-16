@@ -25,7 +25,14 @@ The objective of this project is to go through each package and determine which 
 - Identify any memory leaks or classes that use unnecessary amounts of memory.
 - Assess the effectiveness of existing unit tests.
 
+### 1.3 - Scope
+The parts that we will be testing on are mainly the classes that are located on the net.sf.freecol.common.model and net.sf.freecol.common.mission. We will inspect the code and determine if there is any part that will need to be refactored such as any long methods. Also, we will run the test cases for the specific classes to see if the code coverage is satisfactory.
+
 # 2 - Test Items
+
+## 2.1 - Program Modules
+
+
 # 3 - Features to be Tested
 # 4 - Features not to be Tested
 # 5 - Approach
