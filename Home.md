@@ -100,6 +100,7 @@ The parts that we will be testing on are mainly the classes that are located on 
 - Google CodePro
 - Eclipse memory analyzer
 - FindBugs
+- PMD
 
 ### 8.4 - Risks and Assumptions
 
