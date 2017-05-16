@@ -91,6 +91,7 @@ The parts that we will be testing on are mainly the classes that are located on 
 
 ### 8.2 - Software
 - Eclipse will be used for this project. Several of the tools we will be using are specific to Eclipse. 
+- Slack will be used for communication between team members.
 
 ### 8.3 - Security
 - No security requirements are necessary.
