@@ -9,13 +9,21 @@
 8. [Environmental Requirements](#environmental-requirements)
 9. [Change Management Procedures](#change-management-procedures)
 
-# Introduction
+# 1 - Introduction
 **The Software Test Plan (STP) is designed to prescribe the scope, approach, resources, and schedule of all testing activities. The plan must identify the items to be tested, the features to be tested, the types of testing to be performed, the personnel responsible for testing, the resources and schedule required to complete testing, and the risks associated with the plan.**
 
 Free Col is a turn based colonization game. The goal of the game is to develop a thriving colony on a newly discovered continent. Freecol is an open-source project written mainly in Java, and has been in development and revision for more than fourteen years.  FreeCol runs on Windows, Linux, and Mac. Although the project has been in development for so long, there is always room for improvement. Our main agenda is to inspect the code for any errors, test the code, and refactor it to make the program more efficient.
 
-### Objectives
-The objective of this project is to go through each package and determine which class we need to refactor. Create test cases to make sure there are no errors or glitch.  
+### 1.1 - Objectives
+The objective of this project is to go through each package and determine which class we need to refactor. Create test cases to make sure there are no errors or glitch.
+
+### 1.2 - Testing Strategy
+
+**Testing is the process of analyzing a software item to detect the differences between existing and required conditions and to evaluate the features of the software item.**
+- Identify classes with high average cyclomatic complexity and try to reduce the complexity by refactoring the methods in those classes. Overly complex methods make the code more difficult to understand and test. Priority will be given to the classes with the highest cyclomatic complexity.
+- Generate unit tests for important classes and make sure those unit tests are effective through mutation testing. In this case, we have chosen to test classes from the common.model package, since the classes in that package drive the game.
+- Identify any memory leaks or classes that use unnecessary amounts of memory.
+- Assess the effectiveness of existing unit tests.
 
 # Test Items
 # Features to be Tested
