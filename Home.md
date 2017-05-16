@@ -1,13 +1,13 @@
 # Table of Contents
-1. [Introduction](#introduction)
-2. [Test Items](#test-items)
-3. [Features to be Tested](#features-to-be-tested)
-4. [Features not to be Tested](#features-not-to-be-tested)
-5. [Approach](#approach)
-6. [Pass/Fail Criteria](#pass-fail-criteria)
-7. [Testing Process](#testing-processes)
-8. [Environmental Requirements](#environmental-requirements)
-9. [Change Management Procedures](#change-management-procedures)
+1. [Introduction](#1---introduction)
+2. [Test Items](#2---test-items)
+3. [Features to be Tested](#3---features-to-be-tested)
+4. [Features not to be Tested](#4---features-not-to-be-tested)
+5. [Approach](#5---approach)
+6. [Pass/Fail Criteria](#6---pass-fail-criteria)
+7. [Testing Process](#7---testing-processes)
+8. [Environmental Requirements](#8---environmental-requirements)
+9. [Change Management Procedures](#9---change-management-procedures)
 
 # 1 - Introduction
 **The Software Test Plan (STP) is designed to prescribe the scope, approach, resources, and schedule of all testing activities. The plan must identify the items to be tested, the features to be tested, the types of testing to be performed, the personnel responsible for testing, the resources and schedule required to complete testing, and the risks associated with the plan.**
@@ -25,11 +25,11 @@ The objective of this project is to go through each package and determine which 
 - Identify any memory leaks or classes that use unnecessary amounts of memory.
 - Assess the effectiveness of existing unit tests.
 
-# Test Items
-# Features to be Tested
-# Features not to be Tested
-# Approach
-# Pass/Fail Criteria
-# Testing Processes
-# Environmental Requirements
-# Change Management Procedures
+# 2 - Test Items
+# 3 - Features to be Tested
+# 4 - Features not to be Tested
+# 5 - Approach
+# 6 - Pass/Fail Criteria
+# 7 - Testing Processes
+# 8 - Environmental Requirements
+# 9 - Change Management Procedures
